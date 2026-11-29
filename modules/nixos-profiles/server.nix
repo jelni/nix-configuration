@@ -38,6 +38,7 @@
     snowflake-proxy
     soju
     srvos-server
+    ssh-agent-auth
     starla
     static-client-id
     streamed-88x31
