@@ -2,6 +2,7 @@
 {
   programs.vesktop = {
     enable = true;
+    package = pkgs.unstable.vesktop;
 
     settings = {
       discordBranch = "canary";
@@ -216,5 +217,5 @@
     };
   };
 
-  xdg.autostart.entries = [ "${pkgs.vesktop}/share/applications/vesktop.desktop" ];
+  xdg.autostart.entries = [ "${config.programs.vesktop.package}/share/applications/vesktop.desktop" ];
 }
