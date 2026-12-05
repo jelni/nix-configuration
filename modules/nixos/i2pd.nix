@@ -1,7 +1,9 @@
-{ config, pkgs, ... }:
-let
-  sam = config.services.i2pd.proto.sam;
-in
+{
+  config,
+  lib,
+  pkgs,
+  ...
+}:
 {
   services = {
     i2pd = {
@@ -16,20 +18,20 @@ in
         };
 
         ipv6 = true;
+        sam.port = 7656;
         upnp.enabled = true;
       };
     };
 
-    monero.extraConfig = "tx-proxy=i2p,${sam.address}:${toString sam.port},disable_noise";
+    monero.extraConfig = "tx-proxy=i2p,localhost:${toString config.services.i2pd.settings.sam.port},disable_noise";
     qbittorrent.serverConfig.BitTorrent.Session.I2P.Enabled = true;
   };
 
   systemd.services.qbittorrent = {
     after = [ "i2pd.service" ];
-    path = [ pkgs.netcat ];
 
     preStart = ''
-      while ! nc -z ${sam.address} ${toString sam.port}; do
+      while ! ${lib.getExe pkgs.netcat} -z localhost ${toString config.services.i2pd.settings.sam.port}; do
         sleep 1
       done
     '';
