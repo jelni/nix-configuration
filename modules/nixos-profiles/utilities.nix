@@ -5,6 +5,7 @@
     dhcpcd
     gvfs
     location
+    onlyoffice
     pipewire
     printing
     srvos-userspace

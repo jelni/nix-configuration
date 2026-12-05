@@ -27,7 +27,6 @@
     lucida-downloader
     nautilus
     nodejs
-    onlyoffice-desktopeditors
     parted
     pinta
     python314FreeThreading
