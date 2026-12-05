@@ -6,20 +6,18 @@ in
   services = {
     i2pd = {
       enable = true;
-      bandwidth = 1024;
-      enableIPv6 = true;
 
-      proto = {
+      settings = {
+        bandwidth = 1024;
+
         http = {
-          enable = true;
           address = "0.0.0.0";
-          strictHeaders = false;
+          strictheaders = false;
         };
 
-        sam.enable = true;
+        ipv6 = true;
+        upnp.enabled = true;
       };
-
-      upnp.enable = true;
     };
 
     monero.extraConfig = "tx-proxy=i2p,${sam.address}:${toString sam.port},disable_noise";

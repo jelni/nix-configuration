@@ -1,8 +1,6 @@
-{ config, ... }:
 {
   services = {
-    caddy.virtualHosts."home.jel.gay".extraConfig =
-      "reverse_proxy :${toString config.services.home-assistant.config.http.server_port}";
+    caddy.virtualHosts."home.jel.gay".extraConfig = "reverse_proxy :8123";
 
     home-assistant = {
       enable = true;
@@ -10,15 +8,7 @@
       config = {
         default_config = { };
         homeassistant.unit_system = "metric";
-
-        http = {
-          use_x_forwarded_for = true;
-
-          trusted_proxies = [
-            "127.0.0.1"
-            "::1"
-          ];
-        };
+        http = { };
 
         scrape = [
           {
@@ -41,8 +31,6 @@
         "ipp"
         "qbittorrent"
       ];
-
-      openFirewall = true;
     };
   };
 }
