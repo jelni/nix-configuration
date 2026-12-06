@@ -1,4 +1,9 @@
-{ perSystem, pkgs, ... }:
+{
+  config,
+  osConfig,
+  pkgs,
+  ...
+}:
 {
   xdg = {
     enable = true;
@@ -7,15 +12,15 @@
     mimeApps = {
       enable = true;
 
-      defaultApplicationPackages = with pkgs; [
-        zed-editor
-        telegram-desktop
-        tutanota-desktop
-        perSystem.firefox.firefox-nightly-bin
-        onlyoffice-desktopeditors
-        loupe
-        mpv
-        file-roller
+      defaultApplicationPackages = [
+        config.programs.zed-editor.package
+        pkgs.telegram-desktop
+        pkgs.tutanota-desktop
+        config.programs.firefox.package
+        osConfig.programs.onlyoffice.package
+        pkgs.loupe
+        config.programs.mpv.package
+        pkgs.file-roller
       ];
     };
   };
