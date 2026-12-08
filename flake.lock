@@ -1095,15 +1095,16 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1793720223,
-        "narHash": "sha256-hb0EquOI0UH3Zzd/SfykmNS3mNJ5PD+t3XShdvcrYvk=",
-        "owner": "ananthb",
+        "lastModified": 1796690979,
+        "narHash": "sha256-2+B3lIWrvM2UQMx3X52Iscb8QltFKWHsXwQ08jQA2O8=",
+        "owner": "jelni",
         "repo": "starla",
-        "rev": "032aeec39971c9fb1673dbe95c945fb39a50b621",
+        "rev": "95bf53d779b491c6fd14caded3751c5ec5ea8b3e",
         "type": "github"
       },
       "original": {
-        "owner": "ananthb",
+        "owner": "jelni",
+        "ref": "nix-aws-lc",
         "repo": "starla",
         "type": "github"
       }
