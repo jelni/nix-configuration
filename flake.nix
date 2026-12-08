@@ -74,7 +74,7 @@
     };
 
     starla = {
-      url = "github:ananthb/starla";
+      url = "github:jelni/starla/nix-aws-lc";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
