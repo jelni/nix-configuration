@@ -5,11 +5,11 @@
     dhcpcd
     gvfs
     location
-    onlyoffice
     pipewire
     printing
     srvos-userspace
     udev
     udisks2
+    utilities-packages
   ];
 }
