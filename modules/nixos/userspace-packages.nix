@@ -29,7 +29,7 @@
     nodejs
     parted
     pinta
-    python314FreeThreading
+    python315FreeThreading
     quodlibet-full
     snapshot
     sparrow
