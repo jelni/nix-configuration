@@ -17,8 +17,16 @@
           strictheaders = false;
         };
 
+        httpproxy.enabled = false;
         ipv6 = true;
-        sam.port = 7656;
+        nat = false;
+
+        sam = {
+          enabled = true;
+          port = 7656;
+        };
+
+        socksproxy.enabled = false;
         upnp.enabled = true;
       };
     };
