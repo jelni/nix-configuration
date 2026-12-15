@@ -461,6 +461,7 @@
         "accessibility.typeaheadfind.flashBar".Value = 0;
         "browser.aboutConfig.showWarning".Value = false;
         "browser.download.autohideButton".Value = false;
+        "browser.highlightToSearch.enabled".Value = false;
         "browser.search.suggest.enabled.private".Value = true;
         "browser.startup.page".Value = 3;
         "browser.tabs.groups.enabled".Value = false;
