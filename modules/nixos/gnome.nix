@@ -110,6 +110,7 @@
             "code.desktop:1"
             "dev.zed.Zed.desktop:1"
             "firefox-nightly.desktop:1"
+            "io.github.quodlibet.QuodLibet.desktop:1"
             "org.telegram.desktop.desktop:2"
             "vesktop.desktop:2"
           ];
