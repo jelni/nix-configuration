@@ -60,13 +60,11 @@
                   (lib.getExe pkgs.nixos-rebuild)
                   "boot"
                 ]
-                + lib.optionals config.nix.distributedBuilds [
+                ++ lib.optionals config.nix.distributedBuilds [
                   "--max-jobs"
                   0
                 ]
-                + [
-                  "--flake"
-                ]
+                ++ [ "--flake" ]
               )
             } "$flake"
           fi
