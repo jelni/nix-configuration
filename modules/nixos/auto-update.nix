@@ -20,7 +20,7 @@
             lib.escapeShellArgs [
               (lib.getExe' pkgs.uutils-coreutils "uutils-readlink")
               "--canonicalize"
-              "/run/current-system"
+              "/nix/var/nix/profiles/system"
             ]
           })
 
