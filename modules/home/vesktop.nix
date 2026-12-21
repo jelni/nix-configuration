@@ -12,6 +12,8 @@
         "en-US"
         "pl"
       ];
+
+      webRTCIPHandlingPolicy = "default_public_and_private_interfaces";
     };
 
     vencord = {
