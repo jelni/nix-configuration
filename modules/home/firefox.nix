@@ -624,6 +624,7 @@
         "devtools.webconsole.persistlog" = true;
         "devtools.webconsole.timestampMessages" = true;
         "findbar.highlightAll" = true;
+        "middlemouse.paste" = false;
         "privacy.donottrackheader.enabled" = true;
         "sidebar.main.tools" = "";
         "sidebar.verticalTabs" = true;
