@@ -2,6 +2,7 @@
 {
   imports = with flake.nixosModules; [
     acme
+    apcupsd
     baserow
     bluesky-pds
     caddy
