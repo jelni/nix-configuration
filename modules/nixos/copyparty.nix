@@ -1,4 +1,9 @@
-{ config, inputs, ... }:
+{
+  config,
+  inputs,
+  pkgs,
+  ...
+}:
 let
   agenix-secret = file: {
     inherit file;
@@ -43,6 +48,8 @@ in
             "bomba"
           ];
         };
+
+        package = pkgs.copyparty-unstable;
 
         settings = {
           au-vol = 100;

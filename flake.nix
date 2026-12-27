@@ -21,7 +21,7 @@
     };
 
     copyparty = {
-      url = "github:9001/copyparty";
+      url = "github:9001/copyparty/pull/1453/head";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
