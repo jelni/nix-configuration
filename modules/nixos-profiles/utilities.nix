@@ -3,6 +3,7 @@
   imports = with flake.nixosModules; [
     appimage
     dhcpcd
+    exfat
     gvfs
     location
     pipewire
