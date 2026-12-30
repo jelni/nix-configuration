@@ -5,6 +5,7 @@
     flatpak
     fonts
     gnome
+    gpu-screen-recorder
     halloy
     nautilus-open-any-terminal
     obs-studio
