@@ -2,7 +2,9 @@
 {
   imports = with flake.nixosModules; [
     appimage
+    auto-update
     dhcpcd
+    distributed-builds
     exfat
     gvfs
     location
