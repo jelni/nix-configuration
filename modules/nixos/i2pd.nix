@@ -26,12 +26,11 @@
           port = 7656;
         };
 
-        socksproxy.enabled = false;
         upnp.enabled = true;
       };
     };
 
-    monero.extraConfig = "tx-proxy=i2p,localhost:${toString config.services.i2pd.settings.sam.port},disable_noise";
+    monero.extraConfig = "tx-proxy=i2p,127.0.0.1:4447,disable_noise";
     qbittorrent.serverConfig.BitTorrent.Session.I2P.Enabled = true;
   };
 
