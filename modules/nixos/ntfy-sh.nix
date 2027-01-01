@@ -4,7 +4,7 @@ let
 in
 {
   services = {
-    caddy.virtualHosts.${domain}.extraConfig = "reverse_proxy :2586";
+    caddy.virtualHosts.${domain}.extraConfig = "reverse_proxy [::1]:2586";
 
     ntfy-sh = {
       enable = true;
