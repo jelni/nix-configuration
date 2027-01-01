@@ -1,9 +1,9 @@
 { pkgs, ... }: {
   fonts.packages = with pkgs; [
     corefonts
-    fira-code
     inter
-    iosevka
+    nerd-fonts.fira-code
+    nerd-fonts.iosevka
     noto-fonts
     ocr-a
     vista-fonts
